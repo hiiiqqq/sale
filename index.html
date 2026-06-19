@@ -1,0 +1,268 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Popular WordPress Plugins</title>
+  
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+  <style>
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      font-family: 'Poppins', sans-serif;
+      background-color: #ffffff;
+      color: #1a1a1a;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      min-height: 100vh;
+      padding: 40px 20px;
+    }
+
+    .catalog-container {
+      max-width: 550px;
+      width: 100%;
+      margin: 0 auto;
+    }
+
+    .header {
+      text-align: center;
+      margin-bottom: 30px;
+    }
+
+    .logo-img {
+      width: 80px;
+      height: auto;
+      margin-bottom: 25px;
+    }
+
+    .main-title {
+      font-size: 28px;
+      font-weight: 500;
+      color: #1e1e1e;
+      text-align: left;
+      margin-bottom: 35px;
+    }
+
+    .plugins-grid {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      column-gap: 24px;
+      row-gap: 40px;
+      margin-bottom: 60px;
+    }
+
+    .plugin-card {
+      display: flex;
+      flex-direction: column;
+    }
+
+    .plugin-img-wrapper {
+      width: 100%;
+      height: 170px;
+      border-radius: 12px;
+      overflow: hidden;
+      margin-bottom: 14px;
+      background-color: #f3f4f6;
+    }
+
+    .plugin-img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+    }
+
+    .plugin-title {
+      font-size: 18px;
+      font-weight: 500;
+      color: #2c2c2c;
+      margin-bottom: 4px;
+    }
+
+    .plugin-price {
+      font-size: 15px;
+      font-weight: 600;
+      color: #3b82f6;
+      margin-bottom: 14px;
+    }
+
+    .buy-btn {
+      display: block;
+      width: 100%;
+      padding: 11px 0;
+      background-color: #4da1ff; 
+      color: #ffffff;
+      border: none;
+      border-radius: 8px;
+      font-size: 15px;
+      font-weight: 600;
+      text-align: center;
+      text-decoration: none;
+      cursor: pointer;
+      transition: background-color 0.2s ease, transform 0.1s ease;
+    }
+
+    .buy-btn:hover {
+      background-color: #358eff;
+    }
+
+    .buy-btn:active {
+      transform: scale(0.98);
+    }
+
+    .footer {
+      text-align: center;
+      border-top: 1px solid #f0f0f0;
+      padding-top: 30px;
+    }
+
+    .copyright {
+      font-size: 11px;
+      color: #9ca3af;
+      margin-bottom: 12px;
+      text-transform: uppercase;
+      letter-spacing: 0.5px;
+    }
+
+    .support-text {
+      font-size: 12px;
+      color: #6b7280;
+      margin-bottom: 20px;
+    }
+
+    .support-link {
+      color: #3b82f6;
+      text-decoration: none;
+    }
+
+    .support-link:hover {
+      text-decoration: underline;
+    }
+
+    .social-icons {
+      display: flex;
+      justify-content: center;
+      gap: 16px;
+    }
+
+    .social-link {
+      color: #3b82f6;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      transition: opacity 0.2s;
+    }
+
+    .social-link:hover {
+      opacity: 0.7;
+    }
+
+    .social-link svg {
+      width: 18px;
+      height: 18px;
+      fill: currentColor;
+    }
+
+    @media (max-width: 480px) {
+      .plugins-grid {
+        grid-template-columns: 1fr;
+        row-gap: 35px;
+      }
+      .main-title {
+        font-size: 24px;
+        text-align: center;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <div class="catalog-container">
+    
+    <header class="header">
+      <svg class="logo-img" viewBox="0 0 100 100" fill="none" xmlns="http://www.w3.org/2000/svg">
+        <circle cx="40" cy="50" r="16" fill="#3b82f6" opacity="0.8"/>
+        <circle cx="60" cy="50" r="16" fill="#60a5fa" opacity="0.9"/>
+        <circle cx="50" cy="35" r="12" fill="#2563eb"/>
+      </svg>
+      <h1 class="main-title">Popular wordpress plugins</h1>
+    </header>
+
+    <main class="plugins-grid">
+      
+      <div class="plugin-card">
+        <div class="plugin-img-wrapper">
+          <img src="https://images.unsplash.com/photo-1551288049-bebda4e38f71?auto=format&fit=crop&w=400&q=80" alt="Rublcon" class="plugin-img">
+        </div>
+        <h2 class="plugin-title">Rublcon</h2>
+        <div class="plugin-price">$100</div>
+        <a href="#" class="buy-btn">Buy</a>
+      </div>
+
+      <div class="plugin-card">
+        <div class="plugin-img-wrapper">
+          <img src="https://images.unsplash.com/photo-1531403009284-440f080d1e12?auto=format&fit=crop&w=400&q=80" alt="Camera" class="plugin-img">
+        </div>
+        <h2 class="plugin-title">Camera</h2>
+        <div class="plugin-price">$200</div>
+        <a href="#" class="buy-btn">Buy</a>
+      </div>
+
+      <div class="plugin-card">
+        <div class="plugin-img-wrapper">
+          <img src="https://images.unsplash.com/photo-1460925895917-afdab827c52f?auto=format&fit=crop&w=400&q=80" alt="G Generator" class="plugin-img">
+        </div>
+        <h2 class="plugin-title">G Generator</h2>
+        <div class="plugin-price">$1000</div>
+        <a href="#" class="buy-btn">Buy</a>
+      </div>
+
+      <div class="plugin-card">
+        <div class="plugin-img-wrapper">
+          <img src="https://images.unsplash.com/photo-1554415707-6e8cfc93fe23?auto=format&fit=crop&w=400&q=80" alt="Invoice Creator" class="plugin-img">
+        </div>
+        <h2 class="plugin-title">Invoice Creator</h2>
+        <div class="plugin-price">$100</div>
+        <a href="#" class="buy-btn">Buy</a>
+      </div>
+
+    </main>
+
+    <footer class="footer">
+      <p class="copyright">© DUGIMAIL. All rights reserved.</p>
+      <p class="support-text">
+        If you have any questions please contact us 
+        <a href="mailto:sabrihakuli@outlook.com" class="support-link">sabrihakuli@outlook.com</a>
+      </p>
+      
+      <div class="social-icons">
+        <a href="#" class="social-link" title="Facebook">
+          <svg viewBox="0 0 24 24"><path d="M22 12c0-5.52-4.48-10-10-10S2 6.48 2 12c0 4.84 3.44 8.87 8 9.8V15H8v-3h2V9.5C10 7.57 11.57 6 13.5 6H16v3h-2c-.55 0-1 .45-1 1v2h3v3h-3v6.95c4.56-.93 8-4.96 8-9.75z"/></svg>
+        </a>
+        <a href="#" class="social-link" title="Dribbble">
+          <svg viewBox="0 0 24 24"><path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm6.65 4.81c.84.97 1.35 2.23 1.35 3.61-.03-.02-.55-.17-1.11-.17-.61 0-1.78.13-3.13.39-.23-.55-.47-1.1-.73-1.64 1.54-.6 2.92-1.42 3.62-2.19zM12 4c1.86 0 3.55.67 4.86 1.78-.65.71-1.92 1.48-3.38 2.05-1.22-2.19-2.58-4.12-2.73-4.34.41-.1.84-.16 1.25-.16zm-3.35.85c.13.19 1.47 2.08 2.7 4.24-2.55.77-5.18.79-5.46.79-.04-.61.1-1.21.32-1.77.61-.06 1.76-.23 2.74-1.26zM4.05 10.15c.34 0 2.51-.03 5.09-.72.16.34.33.68.49 1.02-3.18.99-4.38 3.25-4.48 3.45-.73-1.12-1.15-2.46-1.15-3.89.01-.3.02-.58.05-.86zm1.31 5c.12-.22 1.54-2.58 4.79-3.48.51 1.28.98 2.54 1.35 3.65-2.45.92-3.81 2.95-3.95 3.17-.98-1-.18-2.11-.18-3.34zm6.64 4.85c-.09 0-.17-.01-.26-.01.12-.21 1.34-2.09 3.64-3 1.38 3.2 2.03 5.01 2.07 5.11-1.62.91-3.47 1.41-5.45 1.41z"/></svg>
+        </a>
+        <a href="#" class="social-link" title="LinkedIn">
+          <svg viewBox="0 0 24 24"><path d="M19 0h-14c-2.761 0-5 2.239-5 5v14c0 2.761 2.239 5 5 5h14c2.762 0 5-2.239 5-5v-14c0-2.761-2.238-5-5-5zm-11 19h-3v-11h3v11zm-1.5-12.268c-.966 0-1.75-.79-1.75-1.764s.784-1.764 1.75-1.764 1.75.79 1.75 1.764-.783 1.764-1.75 1.764zm13.5 12.268h-3v-5.604c0-3.368-4-3.113-4 0v5.604h-3v-11h3v1.765c1.396-2.586 7-2.777 7 2.476v6.759z"/></svg>
+        </a>
+        <a href="#" class="social-link" title="Instagram">
+          <svg viewBox="0 0 24 24"><path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zM12 0C8.741 0 8.333.014 7.053.072 2.695.272.273 2.69.073 7.051.014 8.333 0 8.741 0 12c0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98C15.668.014 15.259 0 12 0zm0 5.838a6.162 6.162 0 1 0 0 12.324 6.162 6.162 0 0 0 0-12.324zM12 16a4 4 0 1 1 0-8 4 4 0 0 1 0 8zm6.406-11.845a1.44 1.44 0 1 0 0 2.881 1.44 1.44 0 0 0 0-2.881z"/></svg>
+        </a>
+        <a href="#" class="social-link" title="Twitter">
+          <svg viewBox="0 0 24 24"><path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z"/></svg>
+        </a>
+      </div>
+    </footer>
+
+  </div>
+
+</body>
+</html>
